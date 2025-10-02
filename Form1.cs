@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace p5_SerialVisual
-{//segundo cambio/
+{//segundo cambio 3/
     public partial class Form1 : Form//inicia la definicion de la clase
     {
         public Form1() // constructor
